@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+# datasets & model artifacts (regenerate with scripts/ + train.py)
+*.csv
+*.npy
+*.npz
+*.h5
+*.joblib
+*.pt
+*.pth
+artifacts/*
+!artifacts/.gitkeep
+data/

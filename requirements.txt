@@ -1,0 +1,9 @@
+# Core (preprocessing, sklearn baseline, tests) — enough for CI / smoke tests
+numpy>=1.26
+scikit-learn>=1.4
+pandas>=2.0
+pillow>=10.0
+# Full pipeline on your machine: Transformer training + landmark extraction + webcam
+torch>=2.2
+mediapipe>=0.10
+opencv-python>=4.9
